@@ -1,0 +1,5 @@
+- No prefix by default, could be set with `CSetPrefix`
+- Works in `CPrintToChat`, `CPrintToChatAll`, `CPrintToChatTeam`, `CPrintToChatAdmins` and `CReplyToCommand`
+- Message format: `"{prefix}[Prefix] {default}Message"` (`{reply2cmd}` in case of `CReplyToCommand`)
+- Could be turned off for the next use with `CSkipNextPrefix`
+- Could be set saved to plugin config file with `CSavePrefix` (other plugins can load it via `CLoadPluginConfig`)
