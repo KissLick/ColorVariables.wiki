@@ -1,0 +1,3 @@
+- Every variable can be redirected to another (except direct colors and forwarded variables)
+  - `"mycolor" "{nicecolor}"`
+- Variable can be redirected 10x at max
