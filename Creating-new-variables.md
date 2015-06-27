@@ -1,0 +1,9 @@
+- Server master
+ - in `global.cfg` or `plugin.PLUGIN_NAME.cfg`
+  - Examples: 
+   - `"{newcolor}" "{darkred}"`
+      - **NOT** `"{newcolor}" "darkred"`
+   - `"{newcolor}" "{#FF0000}"`
+      - **NOT** `"{newcolor}" "#FF0000"`
+- Plugin
+ - `CAddVariable`
