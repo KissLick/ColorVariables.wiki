@@ -1,0 +1,4 @@
+- Starts with `#`
+- Has two different "mods", RGB `{#RRGGBB}` and RGBA `{#RRGGBBAA}`
+- Works only in older versions of engine (CS:S, TF2, HL2, DOD:S, ...) - **NOT CS:GO!**
+- Of course, direct color cannot be redirected
