@@ -1,0 +1,7 @@
+- Name starts with `@` and cannot contain whitespace
+- Can pass a single argument `{@playerteam 15}` separated by a whitespace
+  - `PrintToChatAll("Player {@playerteam %d}%N {defalut}has died!", client, client);`
+- Won't work if their parental plugin is not loaded
+- For parental plugin:
+  - Use forward `public COnForwardedVariable(String:sCode[], String:sData[], iDataSize, String:sColor[], iColorSize)` to catch your variable
+  - Must return actual color code - cannot be redirected (use `CGetColor` to get actual color code)
