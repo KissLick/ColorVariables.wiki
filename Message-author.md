@@ -1,0 +1,3 @@
+- No author by default
+- Works in `CPrintToChat`, `CPrintToChatAll`, `CPrintToChatTeam` and `CPrintToChatAdmins`
+- Must by set with `CSetNextAuthor` to use in next message
